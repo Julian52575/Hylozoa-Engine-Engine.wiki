@@ -33,11 +33,9 @@
 ---
 # Input
 
-## Input-System
+## Keyboard / mouse
 
-### Keyboard / mouse
-
-### Action mapping
+## Action mapping
 
 ---
 ---
