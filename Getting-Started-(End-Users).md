@@ -1,4 +1,4 @@
-# Getting-Started
+# 0 Getting-Started
 
 ## Requirements
 
@@ -9,7 +9,7 @@
 ## Finding help
 
 ---
-# Building-the-Engine
+# 1 Building-the-Engine
 
 ## Windows build
  
@@ -18,14 +18,14 @@
 ## Common build errors
 
 ---
-# Project-Layout
+# 2 Project-Layout
 
 ## Engine vs game code
 
 ## Folder responsibilities
 
 ---
-# Hello-World tutorial
+# 3 Hello-World tutorial
 
 ## Minimal ECS + Lua example
 
