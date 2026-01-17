@@ -28,10 +28,10 @@
 ### Cameras
 
 ### Viewports
----
----
 
-# Input & Audio
+---
+---
+# Input
 
 ## Input-System
 
@@ -39,11 +39,13 @@
 
 ### Action mapping
 
-## Audio-System
+---
+---
+# Audio
 
-### Audio backend
+## Audio backend
 
-### Spatial vs non-spatial audio
+## Spatial vs non-spatial audio
 
 ---
 ---
