@@ -1,11 +1,17 @@
-# Contributing
-
 Thank you for considering working on Hylozoa-Engine !  
 Find bellow all the informations you need to contribute efficiently to the project.  
 
 ## How to contribute
 
 - Read this page carefully.
+- Create an issue or choose an unassigned one.
+- Create a branch for this issue.
+- Code and commit your changes.
+- Create a pull request from your branch to a target than isn't `main`.
+    - Make sure the issue you're working on is assigned to this PR.
+- Squash merge after ensuring:
+    - That your change fixes the issue completely. We like to avoid [Reverting](https://git-scm.com/docs/git-revert) when possible.
+    - That the workflow tests are passing.
 
 ## Branch guidelines
 
